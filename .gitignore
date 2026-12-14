@@ -1,0 +1,12 @@
+# Compiled files
+*.exe
+*.out
+*.test
+lesson-01
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

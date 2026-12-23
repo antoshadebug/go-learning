@@ -1,6 +1,9 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"lesson-01/examples/level4/step5/students"
+)
 
 func main() {
 	var name string                   // Задание переменной name
@@ -26,4 +29,7 @@ func main() {
 			mark,
 		),
 	) // Вывод результата
+
+	student1 := students.Student{}
+	fmt.Println(student1)
 }
